@@ -1,0 +1,12 @@
+{
+  "id": "freelook",
+  "name": "Freelook",
+  "version": "1.0.0",
+  "author": "Diogenes",
+  "description": "Zero-delay Freelook mod with camera perspective, axis inversion, sensitivity, crosshair hiding, smooth camera movement, and smooth return.",
+  "entry": "com.freelook.FreelookMod",
+  "loader": "0.2.0",
+  "mixins": [
+    "freelook.mixins.json"
+  ]
+}
